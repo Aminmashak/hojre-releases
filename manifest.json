@@ -1,0 +1,8 @@
+{
+  "app": "hojre",
+  "version": "1.1.0",
+  "builtAt": "2026-11-26T08:45:16.665Z",
+  "size": 176731,
+  "sha256": "dd70381d53eacafbfa8d4f30ca38aa2ad03019d8e8140ca3876a944c6f59353e",
+  "algorithm": "aes-256-gcm + brotli"
+}
